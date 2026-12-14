@@ -7,5 +7,6 @@ int main()
     crypt.DisplayMessage(); // display the message
 
     std::cin.get(); // pause for a keypress before closing
+    ShowCryptMenu();
     return 0;
 }

@@ -5,3 +5,4 @@ public:
 	void DisplayMessage(); // function definition
 };
 
+void ShowCryptMenu();
